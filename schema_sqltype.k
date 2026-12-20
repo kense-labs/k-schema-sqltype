@@ -1,7 +1,7 @@
 namespace schema_sqltype;
 
 import std;
-import .internal.core;
+import .internal.schema_sqltype_core;
 
 struct ColumnType {
     k_type:   u8[..23] = "",
@@ -34,7 +34,7 @@ fn map_column(sql_type: const u8[:], not_null: bool, out: ColumnType&) -> i64 {
         return 0;
     }
     if starts_with(sql_type, "VARCHAR(") {
-        let n, ok = core::parse_paren_len(sql_type);
+        let n, ok = schema_sqltype_core::parse_paren_len(sql_type);
         if !ok {
             return 1;
         }

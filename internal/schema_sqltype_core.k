@@ -1,4 +1,4 @@
-namespace core;
+namespace schema_sqltype_core;
 
 import std;
 
