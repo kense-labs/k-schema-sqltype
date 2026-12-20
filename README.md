@@ -1,6 +1,6 @@
 # k-schema-sqltype
 
-K0391 · 数据库类型映射 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0391 · 数据库类型映射 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 数据库 SQL 列类型映射器，将 BIGINT/INT/BOOLEAN/TEXT/VARCHAR(n)/BYTEA 映射为规范 K 类型并校验 VARCHAR 长度与空值约束。
 
@@ -11,7 +11,7 @@ K0391 · 数据库类型映射 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import schema_sqltype;`：
 
 ```sh
-k add kense-labs/k-schema-sqltype --version "^0.1.0"
+k add kense-labs/k-schema-sqltype --version "^0.1.1"
 k lock
 k audit
 ```

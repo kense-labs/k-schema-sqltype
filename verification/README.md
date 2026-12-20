@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `6dc86b9cb4e05c9ee1d3f2f98ad8d51e6b372e78`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `2e99f18d06f6bf8b3ba6c2a651618aec01d9ac00`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为数据库 SQL 列类型映射器，将 BIGINT/INT/BOOLEAN/TEXT/VARCHAR(n)/BYTEA 映射为规范 K 类型并校验 VARCHAR 长度与空值约束。
 - [独立判据及枚举](model.k) 生成 16 个观察值，期望为真的有 10 个，为假的有 6 个。
 - 输入边界为覆盖 6 种 SQL 类型、合法/非法 VARCHAR(n) 长度边界与未知 SQL 类型共 32 组样本。
