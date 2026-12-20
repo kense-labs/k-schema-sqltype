@@ -1,0 +1,8 @@
+{
+  "scope": "数据库 SQL 列类型映射器，将 BIGINT/INT/BOOLEAN/TEXT/VARCHAR(n)/BYTEA 映射为规范 K 类型并校验 VARCHAR 长度与空值约束。",
+  "domain": "覆盖 6 种 SQL 类型、合法/非法 VARCHAR(n) 长度边界与未知 SQL 类型共 32 组样本。",
+  "mutant": [
+    "if n <= 0 || n > 65535 {",
+    "if n < 0 || n > 65535 {"
+  ]
+}
