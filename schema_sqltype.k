@@ -9,13 +9,13 @@ struct ColumnType {
     nullable: bool     = true,
 }
 
-fn sqltype_diagnostic(rc: i64) -> const u8[:] {
+inline fn sqltype_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_varchar_length"; }
     return "unsupported_sql_type";
 }
 
-fn map_column(sql_type: const u8[:], not_null: bool, out: ColumnType&) -> i64 {
+inline fn map_column(sql_type: const u8[:], not_null: bool, out: ColumnType&) -> i64 {
     out = ColumnType { .. };
     if sql_type == "BIGINT" || sql_type == "INT" || sql_type == "INTEGER" {
         out = ColumnType { k_type: "i64", max_len: 8, nullable: !not_null };
