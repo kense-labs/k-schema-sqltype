@@ -2,6 +2,12 @@
 
 All notable changes to `k-schema-sqltype` follow [SemVer 2.0.0](https://semver.org/) and the K ecosystem versioning policy.
 
+## [0.2.0] - 2026-12-22
+
+### Added
+- Extended `map_column` with `SMALLINT`/`INT2`, `INT4`, `INT8`, `FLOAT`/`REAL`, `DOUBLE`/`DOUBLE PRECISION`, `UUID`, `TIMESTAMP`/`TIMESTAMPTZ`, `JSON`/`JSONB`, and `CHAR(n)`.
+- Added `is_supported_sql_type`, `is_numeric_type`, `k_to_sql_type`, and `column_is_variable_length`.
+
 ## [0.1.3] - 2026-12-21
 
 ### Performance & Verification

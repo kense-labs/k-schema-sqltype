@@ -3,8 +3,12 @@
 建议导入名为 `schema_sqltype`。以下为讨论用伪签名，未承诺 K ABI。
 
 ```text
-map_column(input, options) -> Result
-sqltype_diagnostic(error) -> Diagnostic
+map_column(sql_type, not_null, out) -> i64
+sqltype_diagnostic(rc) -> const u8[:]
+is_supported_sql_type(sql_type) -> bool
+is_numeric_type(k_type) -> bool
+k_to_sql_type(k_type, max_len) -> const u8[:]
+column_is_variable_length(ct) -> bool
 ```
 
 | 契约 | 含义 |
