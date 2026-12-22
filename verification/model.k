@@ -7,7 +7,9 @@ fn law(index: i64, expected: bool, actual: bool, post: bool) {
 
 fn main() {
     var idx: i64 = 0;
-    for t_i in 12 {
+    // Retain all eight original type cases first, then append the four new types.
+    let cases: i64[12] = [0, 1, 2, 3, 4, 9, 10, 11, 5, 6, 7, 8];
+    for t_i in cases {
         for nn in 2 {
             let st = if t_i == 0 { "BIGINT" }
                 else if t_i == 1 { "BOOLEAN" }
